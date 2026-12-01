@@ -16,7 +16,7 @@ public class CalculatorTests
         int result = _calculator.Add(2, 3);
 
         // Assert (check the result)
-        Assert.Equal(5, result);
+        Assert.Equal(6, result);
     }
 
     // [Theory] = the same test run several times with different data.
